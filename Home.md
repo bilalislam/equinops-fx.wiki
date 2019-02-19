@@ -1,0 +1,13 @@
+Welcome to the equinops-fx wiki!
+- Installation
+- Configuration
+- Basics
+  - Commands
+  - Events
+  - Queries
+- Domain
+    - With Event Sourcing
+    - Without Event Sourcing
+- Message Bus
+- Examples
+- Roadmap
